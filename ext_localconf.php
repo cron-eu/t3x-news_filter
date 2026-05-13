@@ -15,7 +15,5 @@ if (isset($GLOBALS['TYPO3_REQUEST'])) {
 	}
 }
 
-$GLOBALS['TYPO3_CONF_VARS']['EXT']['news']['classes']['Domain/Repository/CategoryRepository'][] = 'news_filter';
-
 $GLOBALS['TYPO3_CONF_VARS']['EXT']['news']['Controller/NewsController.php']['createDemandObjectFromSettings']['news_filter']
  = \GeorgRinger\NewsFilter\Hooks\EnrichDemandObject::class . '->run';

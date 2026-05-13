@@ -67,7 +67,7 @@ class NewsListActionEventListener
                     'filterCategoriesOrderBy',
                     'filterCategoriesOrderDirection'
                 );
-                $extended['categories'] = $this->categoryRepository->findByIdListWithLanguageSupport($categories2, $categories2order);
+                $extended['categories'] = $this->categoryRepository->findByIdList($categories2, $categories2order);
             }
 
             $tags2 = $this->getAllRecordsByPid('tx_news_domain_model_tag', $settings['filterTags']);
